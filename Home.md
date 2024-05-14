@@ -32,7 +32,9 @@ int main() {
 ```
 
 
-## 2. create 2 single class，logger then Foo， so that Foo construct func and destruct func use log
+## 2. create 2 single class
+
+logger, Foo by order，so that Foo construct func and destruct func use log
 
 #include <iostream>
 #include <string_view>
