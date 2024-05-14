@@ -3,6 +3,7 @@ C++ some tool
 
 ## 1. create a object
 Create object and no need pass full params
+
 ```c++
 #include "farrago.h"
 
@@ -36,6 +37,7 @@ int main() {
 
 logger, Foo by order，so that Foo construct func and destruct func use log
 
+```c++
 #include <iostream>
 #include <string_view>
 
