@@ -33,7 +33,7 @@ int main() {
 ```
 
 
-## 2. create 2 single class
+## 2. create 2 singleton class
 
 logger, Foo by order，so that Foo construct func and destruct func use log
 
